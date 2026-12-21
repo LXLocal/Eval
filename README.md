@@ -3,7 +3,7 @@
 **Project Umbrella:** LXLocal (Independent Canadian AI Research, Ontario, Canada)  
 **Research Instrument:** HarnOS v1.8.1 (Local-first multi-persona agent harness: *Ness* & *LX*)  
 **Status:** Active R&D — Building sealed evaluations & verified trace pipelines (`LXLocal v1`)  
-**License:** MIT (Evaluation Harness & Public Recipes) / Permissive Open Weights  
+**License:** MIT (see LICENSE) for the evaluation harness and public recipes. Open-weight releases follow their base model terms.  
 
 ## What We Are Building
 **LXLocal** is an independent research initiative to build a custom, locally-runnable AI model (`LXLocal`) that combines strong tool-use discipline, multi-domain reasoning (software engineering, creative/3D pipelines, and system operations), and distinct, controllable interaction styles (*Ness* and *LX*)—without relying on closed cloud APIs.
@@ -16,7 +16,7 @@ Rather than guessing or making unverified claims, we build in two measured phase
 Can a small, locally hosted model trained on **container-verified execution traces** and **multi-order blinded persona checks** reliably plan, use tools, and recover from errors across coding and creative workflows without reward hacking or losing factual accuracy?
 
 ## Methodology & Anti-Cheat Evaluation (`LXLocal/Eval`)
-- **Fail-Closed Sandboxed Grading:** Every generated patch or tool action runs inside a rootless, network-disabled container (`--network=none`, read-only root, strict resource caps) with cryptographic SHA-256 verification so the model cannot edit or bypass tests.
+- **Fail-Closed Sandboxed Grading (in build; not yet validated):** The grader is being built. Once finished, every generated patch or tool action runs inside a rootless, network-disabled container (`--network=none`, read-only root, strict resource caps) with cryptographic SHA-256 verification so the model cannot edit or bypass tests.
 - **Truth Before Taste:**
   - **Eval 1 (Execution & Recovery):** Root-cause diagnosis, diff discipline, retry loops, and hidden edge-case pass rates.
   - **Eval 2 (Blinded Persona Parity):** Dual-order `(A,B)` / `(B,A)` judging verifying that switching between *Ness* (collaborative) and *LX* (conduct-first operator) changes tone and autonomy defaults without ever altering facts or safety gates.
