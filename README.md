@@ -31,6 +31,4 @@ Can a small, locally hosted model trained on **container-verified execution trac
 ## Acknowledgments
 *Non-commercial independent research. Compute provider acknowledgments (e.g., myresearchcloud.ca / Computing for Humanity) will be listed here as allocations are awarded.*
 
-## Acknowledgments
-
 This work was supported in part through compute resources provided by myresearchcloud.ca, a service of Computing for Humanity.
