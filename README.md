@@ -77,5 +77,3 @@ First BF16 LoRA fine-tune of `openai/whisper-large-v3-turbo` (`r=16, alpha=32`, 
 ## Acknowledgments
 
 *Independent non-commercial research. Every run logs exact hardware, quantization, data provenance, and failure modes.*
-
-This work was supported in part through compute resources provided by myresearchcloud.ca, a service of Computing for Humanity.
